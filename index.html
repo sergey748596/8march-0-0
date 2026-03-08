@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>С 8 Марта, любимая мама!</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(to bottom, #FFD700, #FF6B6B);
+            font-family: 'Arial', sans-serif;
+        }
+        
+        .card {
+            width: 80%;
+            max-width: 600px;
+            background: #fff;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            position: relative;
+        }
+        
+        .card::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            left: 20px;
+            width: 50px;
+            height: 50px;
+            background: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==') no-repeat center;
+            background-size: contain;
+        }
+        
+        .card h1 {
+            text-align: center;
+            color: #FF6B6B;
+            margin-bottom: 20px;
+        }
+        
+        .card p {
+            text-align: justify;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        .signature {
+            text-align: right;
+            margin-top: 30px;
+            color: #999;
+        }
+        
+        .buttons {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+        }
+        
+        .like-button,
+        .dislike-button {
+            padding: 10px 20px;
+            margin: 0 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        
+        .like-button {
+            background: #78FF78;
+            color: white;
+        }
+        
+        .dislike-button {
+            background: #FF6B6B;
+            color: white;
+        }
+        
+        .like-button:hover,
+        .dislike-button:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>С 8 Марта, дорогая мамочка!</h1>
+        <p>Дорогая мама! От всего сердца поздравляю тебя с замечательным праздником – Международным женским днём!</p>
+        <p>Ты – самый дорогой и близкий человек в моей жизни. Твоя любовь и забота согревают меня каждый день. Спасибо тебе за всё, что ты делаешь для нашей семьи.</p>
+        <p>Желаю тебе крепкого здоровья, счастья, радости и исполнения всех желаний! Пусть каждый твой день будет наполнен улыбками, теплом и любовью близких людей.</p>
+        <div class="signature">
+            С любовью, твой ребёнок
+        </div>
+        
+        <!-- Блок с кнопками -->
+        <div class="buttons">
+            <button class="like-button" onclick="alert('Спасибо за ваш отзыв!')">Нравиться</button>
+            <button class="dislike-button" onclick="alert('Спасибо за ваш отзыв!')">Не нравиться</button>
+        </div>
+    </div>
+
+    <script>
+        // Простой скрипт для обработки кликов (можно расширить функциональность)
+        let likeCount = 0;
+        let dislikeCount = 0;
+
+        document.querySelector('.like-button').addEventListener('click', () => {
+            likeCount++;
+            console.log(`Открытку оценили: ${likeCount} раз`);
+        });
+
+        document.querySelector('.dislike-button').addEventListener('click', () => {
+            dislikeCount++;
+            console.
